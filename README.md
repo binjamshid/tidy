@@ -64,7 +64,7 @@ It requires Xcode and XcodeGen 2.46.0. See [CONTRIBUTING.md](CONTRIBUTING.md) fo
 
 ## Distribution and signing
 
-The intended distribution is a manually installed ZIP/DMG; signing and notarization are optional. Current package installation/upgrade/uninstall acceptance remains open. Existing [GitHub releases](https://github.com/ajraba04/tidy/releases) are separate artifacts and do not acquire this branch's changes until an explicitly authorized release.
+The intended distribution is a manually installed ZIP/DMG; signing and notarization are optional. Current package installation/upgrade/uninstall acceptance remains open. Existing [GitHub releases](https://github.com/binjamshid/tidy/releases) are separate artifacts and do not acquire this branch's changes until an explicitly authorized release.
 
 For a verified, trusted unsigned artifact, use the documented per-app [Gatekeeper procedure](docs/UNSIGNED_INSTALL.md). Notarization is a malware check and developer-identity mechanism; it is not a proof that every app workflow is correct. Project settings request Hardened Runtime with App Sandbox disabled, but final packaged signatures and entitlements require separate inspection.
 

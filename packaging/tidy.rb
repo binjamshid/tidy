@@ -11,10 +11,10 @@ cask "tidy" do
   version "1.5.0"
   sha256 "REPLACE_WITH_RELEASE_ZIP_SHA256"
 
-  url "https://github.com/ajraba04/tidy/releases/download/v#{version}/Tidy-v#{version}.zip"
+  url "https://github.com/binjamshid/tidy/releases/download/v#{version}/Tidy-v#{version}.zip"
   name "Tidy"
   desc "Menu bar app for reclaiming disk space"
-  homepage "https://github.com/ajraba04/tidy"
+  homepage "https://github.com/binjamshid/tidy"
 
   depends_on macos: ">= :sonoma"
 
